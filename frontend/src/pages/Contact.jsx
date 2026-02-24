@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { portfolioData } from '../mock/portfolioData';
-import { Mail, Phone, MapPin, Linkedin, Globe, Send } from 'lucide-react';
+import { Mail, Phone, MapPin, Linkedin, Instagram, Send } from 'lucide-react';
 import { Card, CardContent } from '../components/ui/card';
 import { Badge } from '../components/ui/badge';
 import { Button } from '../components/ui/button';
