@@ -137,13 +137,13 @@ const Contact = () => {
                     <Linkedin className="w-5 h-5" />
                   </a>
                   <a
-                    href={social.github}
+                    href={social.behance}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="p-3 bg-slate-900 hover:bg-slate-800 text-white rounded-lg transition-colors"
-                    data-testid="social-github"
+                    data-testid="social-behance"
                   >
-                    <Github className="w-5 h-5" />
+                    <Globe className="w-5 h-5" />
                   </a>
                 </div>
               </div>
