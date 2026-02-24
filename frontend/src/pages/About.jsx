@@ -50,9 +50,6 @@ const About = () => {
               </h2>
               <div className="space-y-4 text-slate-700 font-light leading-relaxed" data-testid="bio-content">
                 <p>{personalInfo.bio}</p>
-                <p>
-                  Based in {personalInfo.location}, I bring over {personalInfo.stats.yearsExperience} years of experience in product design, combining technical expertise with creative problem-solving.
-                </p>
               </div>
             </div>
             
