@@ -10,18 +10,18 @@ const About = () => {
   const highlights = [
     {
       icon: Award,
-      title: 'Fine Arts & Architecture',
-      description: 'Unique perspective combining artistic creativity with structural thinking'
+      title: 'Architecture & Product Design',
+      description: 'Master\'s from Domus Academy Milan and Bachelor\'s in Architecture from Manipal Academy'
     },
     {
       icon: Lightbulb,
-      title: 'User-Centered Approach',
-      description: 'Passionate about solving problems through thoughtful design'
+      title: 'Sustainability & Innovation',
+      description: 'Creating user-centric solutions that blend beauty, functionality, and sustainability'
     },
     {
       icon: Users,
-      title: 'Collaborative Spirit',
-      description: 'Experience with multidisciplinary teams and diverse projects'
+      title: 'Industry Collaborations',
+      description: 'Experience with top brands including FLOS, Dior, Chicco Italia, and Artsana Group'
     }
   ];
 
