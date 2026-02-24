@@ -10,8 +10,8 @@ const About = () => {
   const highlights = [
     {
       icon: Award,
-      title: 'Architecture & Product Design',
-      description: 'Master\'s from Domus Academy Milan and Bachelor\'s in Architecture from Manipal Academy'
+      title: 'Product Design Education',
+      description: 'Finished Master\'s in Product Design and completed Bachelor\'s in Design from Presidency University Bangalore'
     },
     {
       icon: Lightbulb,
