@@ -113,7 +113,7 @@ export const portfolioData = {
   ],
   
   social: {
-    linkedin: "https://www.linkedin.com/in/karan-nachinolkar-24113b121/",
+    linkedin: "https://www.linkedin.com/in/karan-nachinolkar-24113b121",
     instagram: "https://www.instagram.com/beown._adventure?igsh=MXZ6cmZzN2wyNXp5ZA%3D%3D&utm_source=qr",
     email: "mailto:PDNachinolkar@gmail.com"
   }
