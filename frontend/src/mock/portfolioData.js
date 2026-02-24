@@ -1,109 +1,120 @@
 export const portfolioData = {
   personalInfo: {
-    name: "Alex Morgan",
+    name: "Karan Nachinolkar",
     title: "Product Designer",
-    tagline: "Crafting intuitive experiences through thoughtful design",
-    bio: "With a background in Fine Arts and Architecture, I approach design with a unique perspective that combines artistic creativity with structural thinking. My journey into product design has been driven by a passion for solving complex problems through intuitive, user-centered solutions.",
-    location: "San Francisco, CA",
-    email: "alex.morgan@example.com",
-    phone: "+1 (555) 123-4567",
-    availability: "Available for freelance projects and full-time opportunities",
+    tagline: "Striving for excellence through user-centric innovative solutions that blend beauty, functionality, and sustainability in design",
+    bio: "With a Master's degree in Product Design from Domus Academy Milan and a Bachelor's in Architecture, I bring a unique perspective that combines creative design thinking with structural and functional expertise. My approach to product design is deeply rooted in human-centered research, sustainability, and innovative solutions that create meaningful user experiences.",
+    location: "Milan, Italy",
+    email: "PDNachinolkar@gmail.com",
+    phone: "+39 3278465079",
+    availability: "Available for product design opportunities and collaborative projects",
     stats: {
-      yearsExperience: 5,
-      projectsCompleted: 50,
-      happyClients: 30
+      yearsExperience: 2,
+      projectsCompleted: 15,
+      happyClients: 8
     }
   },
   
   skills: [
-    "UI/UX Design",
-    "Figma",
-    "Adobe Creative Suite",
-    "Prototyping",
-    "Wireframing",
-    "User Research",
-    "Design Systems",
-    "Responsive Design",
-    "Interaction Design",
-    "HTML/CSS",
-    "React Basics",
-    "Design Thinking"
+    "Human Centered Research",
+    "Concept Development",
+    "Design Strategy",
+    "Rhino 7",
+    "Shapr3D",
+    "Solid Works",
+    "Keyshot Rendering",
+    "Rapid Prototyping",
+    "3D Printing",
+    "Product Design",
+    "CAD Modeling",
+    "Team Collaboration",
+    "Sustainability Design",
+    "User-Centric Design"
   ],
   
   projects: [
     {
       id: 1,
-      title: "E-Commerce Mobile App",
-      category: "Mobile Design",
-      description: "A seamless shopping experience designed for modern consumers. Features intuitive navigation, personalized recommendations, and a streamlined checkout process.",
-      tags: ["UI/UX", "Mobile", "Figma"],
+      title: "Drapi - Partnership with Chicco",
+      category: "Product Design",
+      description: "Collaborated with Chicco Italia (Artsana Group) to create Drapi, a top-honored project that was released in November 2024. This partnership project represents innovative solutions in childcare product design.",
+      tags: ["Product Design", "Chicco", "Collaboration"],
       year: "2024",
       featured: true,
       link: "#",
-      image: "https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=800&q=80"
+      image: "https://images.unsplash.com/photo-1515488042361-ee00e0ddd4e4?w=800&q=80"
     },
     {
       id: 2,
-      title: "SaaS Dashboard Design",
-      category: "Web Design",
-      description: "Enterprise-level analytics dashboard with complex data visualization. Focused on clarity and actionable insights for decision-makers.",
-      tags: ["UI/UX", "Dashboard", "Data Viz"],
+      title: "Arora - Portable Lighting",
+      category: "Product Design",
+      description: "An outdoor portable lighting system designed during a workshop with FLOS. Inspired by bioluminescent communication phenomena, Arora creates harmony through adaptive lighting featuring sound-sensitive interactions and solar-powered sustainability.",
+      tags: ["Lighting Design", "FLOS", "Sustainability"],
       year: "2024",
       featured: true,
       link: "#",
-      image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&q=80"
+      image: "https://images.unsplash.com/photo-1513506003901-1e6a229e2d15?w=800&q=80"
     },
     {
       id: 3,
-      title: "Health & Wellness App",
-      category: "Mobile Design",
-      description: "Comprehensive fitness tracking app with personalized workout plans and nutrition guidance. Emphasis on motivation and user engagement.",
-      tags: ["UI/UX", "Health", "Mobile"],
-      year: "2023",
+      title: "Echo-Harness",
+      category: "Assistive Technology",
+      description: "A revolutionary smart harness providing tactile navigation feedback for visually impaired individuals and their canine companions. Uses state-of-the-art sensors, vibrations, and audible signals inspired by echolocation to enhance independence and confidence.",
+      tags: ["Assistive Tech", "Wearable", "Innovation"],
+      year: "2024",
       featured: true,
+      link: "#",
+      image: "https://images.unsplash.com/photo-1548199973-03cce0bbc87b?w=800&q=80"
+    },
+    {
+      id: 4,
+      title: "Rituals - Holistic Living",
+      category: "Brand Experience",
+      description: "A 'phygital' brand experience integrating AR/VR with product storytelling to promote holistic living and mindful beauty. Blends Italian cultural heritage with immersive customer experiences, featuring 'The Labyrinth of Imperfections' installation inspired by chakras.",
+      tags: ["AR/VR", "Brand Design", "Experience"],
+      year: "2024",
+      featured: false,
+      link: "#",
+      image: "https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=800&q=80"
+    },
+    {
+      id: 5,
+      title: "Dreamscape - Career Mentorship",
+      category: "Digital Product",
+      description: "A mobile platform connecting students with industry professionals worldwide for career guidance and insights. Co-developed to bridge the gap between education and industry, empowering students with real-world advice and mentorship.",
+      tags: ["App Design", "UX/UI", "Education"],
+      year: "2024",
+      featured: false,
+      link: "#",
+      image: "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=800&q=80"
+    },
+    {
+      id: 6,
+      title: "Yum Nom Play",
+      category: "Product Design",
+      description: "A smart plate designed to make eating fun for children and easier for parents. Features LED screen customization, time control, personalized Baby ID™, and tangible interaction to create engaging mealtime experiences focused on child well-being.",
+      tags: ["Smart Home", "Child Products", "IoT"],
+      year: "2023",
+      featured: false,
       link: "#",
       image: "https://images.unsplash.com/photo-1476480862126-209bfaa8edc8?w=800&q=80"
     },
     {
-      id: 4,
-      title: "Real Estate Platform",
-      category: "Web Design",
-      description: "Modern property listing platform with advanced search filters and virtual tour capabilities. Designed for both buyers and real estate agents.",
-      tags: ["UI/UX", "Web", "Real Estate"],
+      id: 7,
+      title: "Pureluminé for Dior",
+      category: "Product Design",
+      description: "A portable luxury lamp that blends style and convenience for Dior. Features customizable scent diffusion, Type-C charging, and versatile design that doubles as a unique fragrance diffuser, crafted for sophisticated ambiance creation.",
+      tags: ["Luxury Design", "Dior", "Lighting"],
       year: "2023",
       featured: false,
       link: "#",
-      image: "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=800&q=80"
-    },
-    {
-      id: 5,
-      title: "Educational Platform",
-      category: "Web Design",
-      description: "Online learning platform with interactive course content and progress tracking. Focus on accessibility and inclusive design.",
-      tags: ["UI/UX", "Education", "Accessibility"],
-      year: "2023",
-      featured: false,
-      link: "#",
-      image: "https://images.unsplash.com/photo-1501504905252-473c47e087f8?w=800&q=80"
-    },
-    {
-      id: 6,
-      title: "Finance Management Tool",
-      category: "Mobile Design",
-      description: "Personal finance app helping users track expenses, set budgets, and achieve financial goals. Clean interface with powerful insights.",
-      tags: ["UI/UX", "Finance", "Mobile"],
-      year: "2022",
-      featured: false,
-      link: "#",
-      image: "https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?w=800&q=80"
+      image: "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=800&q=80"
     }
   ],
   
   social: {
-    linkedin: "https://linkedin.com/in/alexmorgan",
-    dribbble: "https://dribbble.com/alexmorgan",
-    behance: "https://behance.net/alexmorgan",
-    twitter: "https://twitter.com/alexmorgan",
-    github: "https://github.com/alexmorgan"
+    linkedin: "https://www.linkedin.com/in/karan-nachinolkar",
+    behance: "https://www.behance.net/karannachino",
+    email: "mailto:PDNachinolkar@gmail.com"
   }
 };
