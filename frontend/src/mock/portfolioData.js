@@ -3,7 +3,7 @@ export const portfolioData = {
     name: "Karan Nachinolkar",
     title: "Product Designer",
     tagline: "Striving for excellence through user-centric innovative solutions that blend beauty, functionality, and sustainability in design",
-    bio: "The one who's constantly taking things apart—not to break them, but to understand how they work, and if possible, make them better. This instinct drives me as an industrial product designer. Having completed my Master's in Milan—where I had the opportunity to collaborate with real brands on live projects—I learned how to quickly align with a company's vision while designing for ever-shifting markets. I bring a hands-on, solution-focused approach to every project, and I don't rest until I've figured out what's missing and made it right. Known for my jolly nature and collaborative spirit, I believe great design happens when curiosity meets persistence.",
+    bio: "The one who's constantly taking things apart, not to break them, but to understand how they work, and if possible, make them better. This instinct drives me as an industrial product designer. Having completed my Master's in Milan, where I had the opportunity to collaborate with real brands on live projects, I learned how to quickly align with a company's vision while designing for ever-shifting markets. I bring a hands-on, solution-focused approach to every project, and I don't rest until I've figured out what's missing and made it right. Known for my jolly nature and collaborative spirit, I believe great design happens when curiosity meets persistence.",
     location: "Goa, India",
     email: "PDNachinolkar@gmail.com",
     phone: "+917722040066",
