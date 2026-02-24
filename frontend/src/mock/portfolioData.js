@@ -3,7 +3,7 @@ export const portfolioData = {
     name: "Karan Nachinolkar",
     title: "Product Designer",
     tagline: "Striving for excellence through user-centric innovative solutions that blend beauty, functionality, and sustainability in design",
-    bio: "With a Master's degree in Product Design from Domus Academy Milan and a Bachelor's in Architecture, I bring a unique perspective that combines creative design thinking with structural and functional expertise. My approach to product design is deeply rooted in human-centered research, sustainability, and innovative solutions that create meaningful user experiences.",
+    bio: "With a Master's degree in Product Design from Domus Academy Milan and a Bachelor's in Architecture, I bring a unique perspective that combines creative design thinking with structural and functional expertise. Currently based in Goa, India, my approach to product design is deeply rooted in human-centered research, sustainability, and innovative solutions that create meaningful user experiences.",
     location: "Goa, India",
     email: "PDNachinolkar@gmail.com",
     phone: "+917722040066",
