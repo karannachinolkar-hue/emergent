@@ -22,7 +22,7 @@ const Navbar = () => {
         <div className="flex items-center justify-between">
           {/* Logo */}
           <Link to="/" className="text-2xl font-bold text-slate-900 hover:text-slate-700 transition-colors">
-            AM
+            KN
           </Link>
 
           {/* Desktop Navigation */}
